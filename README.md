@@ -57,6 +57,7 @@
 - [Buffer](https://buffer.com) – Social media management.  
 - [Canva](https://www.canva.com) – Free templates for social graphics.  
 - [Bitly](https://bitly.com) – URL shortening and tracking.  
+- [Sofia Instagram Character Counter](https://www.sofia-post.com/en/tools/character-counter/instagram) – Check caption length and hashtag counts as you type.
 
 ---
 
